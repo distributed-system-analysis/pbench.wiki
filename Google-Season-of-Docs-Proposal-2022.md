@@ -30,7 +30,7 @@ We can measure success by accomplishing the following tasks:
  * Replace `gh-pages` branch layout with a small page that links to "Read-the-Docs"
  * Consolidate the `doc` and `docs` directory into one
  * Create a process for building and pushing to `Read-the-Docs`
-   * Release branch automation a stretch goal
+   * Release branch automation is a stretch goal
  * Review the various sub-system behaviors to ensure they have coverage in the documentation
 
 ### Timeline
