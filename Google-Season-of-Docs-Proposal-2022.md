@@ -21,7 +21,7 @@ The second goal is to correct and improve the documentation by making sure it re
  * A clear process is established for building the documentation and publishing to Read-the-Docs
  * Enhancing the documentation to streamline and remove duplication along the way
  * Rewriting sections to match current behaviors
- * Adding missing gaps in the documentation
+ * Filling in gaps in the documentation
 
 ### Measuring Success
 
